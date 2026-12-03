@@ -1,0 +1,9 @@
+# Test runner used by tests/test_dijkstra.py.
+pytest>=8.4
+# Data analysis and plotting used by scripts/generate_graphs.py.
+pandas>=2.2
+matplotlib>=3.9
+# PDF generation for the final academic report.
+reportlab>=4.4
+# Editable PowerPoint deck builder.
+python-pptx>=1.0.2
